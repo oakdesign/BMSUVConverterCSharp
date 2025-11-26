@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BMSConverter", "BMSConverter.csproj", "{68B27168-3157-4B60-B690-7617F4B970DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68B27168-3157-4B60-B690-7617F4B970DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68B27168-3157-4B60-B690-7617F4B970DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68B27168-3157-4B60-B690-7617F4B970DF}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{68B27168-3157-4B60-B690-7617F4B970DF}.Debug|x86.Build.0 = Debug|Any CPU
+		{68B27168-3157-4B60-B690-7617F4B970DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68B27168-3157-4B60-B690-7617F4B970DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68B27168-3157-4B60-B690-7617F4B970DF}.Release|x86.ActiveCfg = Release|x86
+		{68B27168-3157-4B60-B690-7617F4B970DF}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {460EDBB7-8292-45FC-AB27-5A54795DACF9}
+	EndGlobalSection
+EndGlobal

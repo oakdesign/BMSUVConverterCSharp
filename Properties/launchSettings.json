@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "BMSConverter": {
+      "commandName": "Project",
+      "commandLineArgs": "\"F:\\Falcon BMS 4.38\\Data\\TerrData\\Korea\\NewTerrain\\Theater.txt\""
+    }
+  }
+}
